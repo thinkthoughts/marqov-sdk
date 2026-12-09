@@ -1,0 +1,152 @@
+{
+ "0": {
+  "widen_executed": 205,
+  "exact_phase": {
+   "simulate": 139,
+   "dict": 139,
+   "qasm2": 139,
+   "qasm3": 139,
+   "qiskit_rt": 139,
+   "cirq_rt": 137,
+   "pennylane_rt": 139,
+   "pyquil_rt": 139,
+   "braket_rt": 139,
+   "qiskit_sim": 300,
+   "cirq_sim": 108,
+   "pennylane_sim": 300
+  },
+  "restored": {
+   "simulate": 0,
+   "dict": 0,
+   "qasm2": 0,
+   "qasm3": 0,
+   "qiskit_rt": 0,
+   "cirq_rt": 0,
+   "pennylane_rt": 0,
+   "pyquil_rt": 67,
+   "braket_rt": 67,
+   "qiskit_sim": 0,
+   "cirq_sim": 0,
+   "pennylane_sim": 0
+  },
+  "structural_mutants_accepted": {
+   "qubit_order_reversed": 88,
+   "rotation_sign_flipped": 158,
+   "last_gate_dropped": 129,
+   "extra_x_on_qubit0": 14
+  },
+  "mutant_executed": {
+   "qubit_order_reversed": 300,
+   "rotation_sign_flipped": 300,
+   "last_gate_dropped": 300,
+   "extra_x_on_qubit0": 300,
+   "unnormalized_plus_orthogonal": 300,
+   "scaled_by_2": 300,
+   "nan_component": 300,
+   "inf_component": 300,
+   "perturbed_2e-7": 300,
+   "perturbed_5e-8": 300,
+   "global_phase": 300
+  }
+ },
+ "1": {
+  "widen_executed": 211,
+  "exact_phase": {
+   "simulate": 138,
+   "dict": 138,
+   "qasm2": 138,
+   "qasm3": 138,
+   "qiskit_rt": 138,
+   "cirq_rt": 139,
+   "pennylane_rt": 138,
+   "pyquil_rt": 138,
+   "braket_rt": 138,
+   "qiskit_sim": 300,
+   "cirq_sim": 101,
+   "pennylane_sim": 300
+  },
+  "restored": {
+   "simulate": 0,
+   "dict": 0,
+   "qasm2": 0,
+   "qasm3": 0,
+   "qiskit_rt": 0,
+   "cirq_rt": 0,
+   "pennylane_rt": 0,
+   "pyquil_rt": 85,
+   "braket_rt": 85,
+   "qiskit_sim": 0,
+   "cirq_sim": 0,
+   "pennylane_sim": 0
+  },
+  "structural_mutants_accepted": {
+   "qubit_order_reversed": 80,
+   "rotation_sign_flipped": 142,
+   "last_gate_dropped": 116,
+   "extra_x_on_qubit0": 13
+  },
+  "mutant_executed": {
+   "qubit_order_reversed": 300,
+   "rotation_sign_flipped": 300,
+   "last_gate_dropped": 300,
+   "extra_x_on_qubit0": 300,
+   "unnormalized_plus_orthogonal": 300,
+   "scaled_by_2": 300,
+   "nan_component": 300,
+   "inf_component": 300,
+   "perturbed_2e-7": 300,
+   "perturbed_5e-8": 300,
+   "global_phase": 300
+  }
+ },
+ "2": {
+  "widen_executed": 209,
+  "exact_phase": {
+   "simulate": 131,
+   "dict": 131,
+   "qasm2": 131,
+   "qasm3": 131,
+   "qiskit_rt": 131,
+   "cirq_rt": 130,
+   "pennylane_rt": 131,
+   "pyquil_rt": 131,
+   "braket_rt": 131,
+   "qiskit_sim": 300,
+   "cirq_sim": 84,
+   "pennylane_sim": 300
+  },
+  "restored": {
+   "simulate": 0,
+   "dict": 0,
+   "qasm2": 0,
+   "qasm3": 0,
+   "qiskit_rt": 0,
+   "cirq_rt": 0,
+   "pennylane_rt": 0,
+   "pyquil_rt": 68,
+   "braket_rt": 68,
+   "qiskit_sim": 0,
+   "cirq_sim": 0,
+   "pennylane_sim": 0
+  },
+  "structural_mutants_accepted": {
+   "qubit_order_reversed": 99,
+   "rotation_sign_flipped": 150,
+   "last_gate_dropped": 121,
+   "extra_x_on_qubit0": 13
+  },
+  "mutant_executed": {
+   "qubit_order_reversed": 300,
+   "rotation_sign_flipped": 300,
+   "last_gate_dropped": 300,
+   "extra_x_on_qubit0": 300,
+   "unnormalized_plus_orthogonal": 300,
+   "scaled_by_2": 300,
+   "nan_component": 300,
+   "inf_component": 300,
+   "perturbed_2e-7": 300,
+   "perturbed_5e-8": 300,
+   "global_phase": 300
+  }
+ }
+}

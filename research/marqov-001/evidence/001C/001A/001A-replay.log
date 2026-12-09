@@ -1,0 +1,402 @@
+Cloning into 'marqov-sdk'...
+Downloading cpython-3.12.16-linux-x86_64-gnu (download) (33.2MiB)
+ Downloaded cpython-3.12.16-linux-x86_64-gnu (download)
+Using CPython 3.12.16
+Creating virtual environment at: .venv
+   Building marqov @ file:///home/dan/rlt-marqov-001a-replay/marqov-sdk
+Downloading sympy (6.0MiB)
+Downloading qiskit-aer (11.8MiB)
+Downloading cupy-cuda13x (52.0MiB)
+Downloading pandas (11.8MiB)
+Downloading ruff (10.2MiB)
+Downloading mypy (14.8MiB)
+Downloading cirq-core (1.9MiB)
+Downloading cryptography (4.5MiB)
+Downloading pydantic-core (2.0MiB)
+Downloading numba (3.6MiB)
+Downloading rustworkx (2.1MiB)
+Downloading cython (3.2MiB)
+Downloading pillow (6.8MiB)
+Downloading numpy (15.8MiB)
+Downloading nvidia-nvjitlink (38.9MiB)
+Downloading matplotlib (8.4MiB)
+Downloading botocore (14.4MiB)
+Downloading scipy (33.6MiB)
+Downloading fonttools (4.8MiB)
+Downloading pennylane (5.2MiB)
+Downloading grpcio (6.5MiB)
+Downloading llvmlite (53.7MiB)
+Downloading networkx (2.0MiB)
+Downloading temporalio (14.1MiB)
+Downloading nvidia-cuda-runtime (2.2MiB)
+Downloading pyqir (2.5MiB)
+Downloading pytket (7.9MiB)
+Downloading qcs-api-client-common (3.3MiB)
+Downloading nvidia-cuda-nvrtc (48.7MiB)
+Downloading nvidia-curand (57.2MiB)
+Downloading qiskit (8.9MiB)
+Downloading typedunits (2.6MiB)
+Downloading pennylane-lightning (24.3MiB)
+Downloading qcs-sdk-python (6.3MiB)
+Downloading scipy-openblas32 (8.4MiB)
+Downloading cutensornet-cu13 (2.9MiB)
+Downloading nvidia-cusparse (147.4MiB)
+Downloading nvidia-cublas (391.5MiB)
+Downloading qutip (27.5MiB)
+Downloading qiskit-ibm-runtime (1.8MiB)
+Downloading quil (2.3MiB)
+Downloading cudensitymat-cu13 (15.1MiB)
+Downloading qdk (7.9MiB)
+Downloading cutensor-cu13 (231.4MiB)
+Downloading nvidia-cusolver (233.3MiB)
+Downloading cuda-quantum-cu13 (120.5MiB)
+Downloading custatevec-cu13 (56.0MiB)
+Downloading symengine (47.9MiB)
+Downloading pennylane-lightning-kokkos (20.1MiB)
+Downloading python-rapidjson (1.7MiB)
+ Downloaded qiskit-ibm-runtime
+Downloading kiwisolver (1.4MiB)
+ Downloaded networkx
+Downloading ast-serialize (1.3MiB)
+ Downloaded pydantic-core
+Downloading pygments (1.2MiB)
+ Downloaded rustworkx
+ Downloaded python-rapidjson
+ Downloaded nvidia-cuda-runtime
+ Downloaded quil
+ Downloaded cirq-core
+ Downloaded pyqir
+ Downloaded typedunits
+ Downloaded cython
+ Downloaded cutensornet-cu13
+ Downloaded ast-serialize
+ Downloaded kiwisolver
+ Downloaded qcs-api-client-common
+ Downloaded pygments
+ Downloaded numba
+   Building cudaq==0.15.1
+ Downloaded cryptography
+ Downloaded fonttools
+   Building rpcq==3.11.0
+ Downloaded pennylane
+ Downloaded sympy
+ Downloaded grpcio
+ Downloaded qcs-sdk-python
+ Downloaded pillow
+ Downloaded qdk
+ Downloaded pytket
+ Downloaded scipy-openblas32
+ Downloaded matplotlib
+ Downloaded ruff
+ Downloaded qiskit
+ Downloaded qiskit-aer
+ Downloaded botocore
+      Built marqov @ file:///home/dan/rlt-marqov-001a-replay/marqov-sdk
+ Downloaded cudensitymat-cu13
+ Downloaded pandas
+ Downloaded numpy
+ Downloaded temporalio
+ Downloaded mypy
+      Built cudaq==0.15.1
+ Downloaded pennylane-lightning-kokkos
+      Built rpcq==3.11.0
+ Downloaded pennylane-lightning
+ Downloaded qutip
+ Downloaded scipy
+ Downloaded nvidia-nvjitlink
+ Downloaded symengine
+ Downloaded nvidia-cuda-nvrtc
+ Downloaded cupy-cuda13x
+ Downloaded nvidia-curand
+ Downloaded custatevec-cu13
+ Downloaded llvmlite
+ Downloaded cuda-quantum-cu13
+ Downloaded nvidia-cusparse
+ Downloaded nvidia-cusolver
+ Downloaded cutensor-cu13
+ Downloaded nvidia-cublas
+Prepared 173 packages in 44.45s
+Installed 180 packages in 1.23s
+ + amazon-braket-default-simulator==1.43.1
+ + amazon-braket-schemas==1.32.2
+ + amazon-braket-sdk==1.127.8
+ + annotated-types==0.7.0
+ + antlr4-python3-runtime==4.13.2
+ + anyio==4.14.2
+ + appdirs==1.4.4
+ + ast-serialize==0.13.1
+ + astpretty==3.0.0
+ + attrs==26.1.0
+ + autograd==1.8.0
+ + autoray==0.8.4
+ + azure-core==1.41.0
+ + azure-identity==1.25.3
+ + azure-quantum==3.12.0
+ + azure-storage-blob==12.29.0
+ + backoff==2.2.1
+ + boltons==25.0.0
+ + boto3==1.43.20
+ + botocore==1.43.20
+ + cachetools==7.1.4
+ + certifi==2026.10.23
+ + cffi==2.0.0
+ + charset-normalizer==3.4.7
+ + cirq==1.6.1
+ + cirq-aqt==1.6.1
+ + cirq-core==1.6.1
+ + cirq-google==1.6.1
+ + cirq-ionq==1.6.1
+ + cirq-pasqal==1.6.1
+ + cirq-web==1.6.1
+ + click==8.4.1
+ + cloudpickle==2.2.1
+ + contourpy==1.3.3
+ + cryptography==50.0.2
+ + cuda-quantum-cu13==0.15.1
+ + cudaq==0.15.1
+ + cudensitymat-cu13==0.5.2
+ + cupy-cuda13x==13.6.0
+ + custatevec-cu13==1.13.1
+ + cutensor-cu13==2.7.0
+ + cutensornet-cu13==2.12.2
+ + cycler==0.12.1
+ + cython==3.2.5
+ + deprecated==1.3.1
+ + diastatic-malt==2.15.3
+ + dill==0.4.1
+ + duet==0.2.9
+ + fastrlock==0.8.3
+ + fonttools==4.63.0
+ + gast==0.7.0
+ + google-api-core==2.25.2
+ + google-auth==2.53.0
+ + googleapis-common-protos==1.75.0
+ + graphviz==0.21
+ + grpc-interceptor==0.15.4
+ + grpcio==1.81.0
+ + grpcio-status==1.71.2
+ + h11==0.16.0
+ + httpcore==1.0.9
+ + httpx==0.28.1
+ + ibm-cloud-sdk-core==3.24.4
+ + ibm-platform-services==0.75.0
+ + ibm-quantum-schemas==0.7.20260419
+ + idna==3.18
+ + iniconfig==2.3.0
+ + isodate==0.7.2
+ + jinja2==3.1.6
+ + jmespath==1.1.0
+ + kiwisolver==1.5.0
+ + lark==1.3.1
+ + librt==0.17.0
+ + llvmlite==0.47.0
+ + markdown-it-py==4.2.0
+ + markupsafe==3.0.3
+ + marqov==0.12.0 (from file:///home/dan/rlt-marqov-001a-replay/marqov-sdk)
+ + marqov-quantumflow==1.0.2
+ + matplotlib==3.10.9
+ + mdurl==0.1.2
+ + mpmath==1.3.0
+ + msal==1.37.0
+ + msal-extensions==1.3.1
+ + msgpack==1.2.4
+ + msrest==0.7.1
+ + mypy==2.4.1
+ + mypy-extensions==1.2.0
+ + nest-asyncio==1.6.0
+ + networkx==3.6.1
+ + nexus-rpc==1.4.0
+ + numba==0.65.1
+ + numpy==2.3.5
+ + nvidia-cublas==13.6.1.10
+ + nvidia-cuda-nvrtc==13.3.33
+ + nvidia-cuda-runtime==13.3.29
+ + nvidia-curand==10.4.3.29
+ + nvidia-cusolver==12.2.6.9
+ + nvidia-cusparse==12.8.2.51
+ + nvidia-nvjitlink==13.3.33
+ + oauthlib==4.0.1
+ + openpulse==1.0.1
+ + openqasm3==1.0.1
+ + opt-einsum==3.4.0
+ + oqpy==0.3.10
+ + orjson==3.11.9
+ + packaging==26.2
+ + pandas==2.3.3
+ + pathspec==1.1.1
+ + pennylane==0.45.1
+ + pennylane-lightning==0.45.0
+ + pennylane-lightning-kokkos==0.45.0
+ + pillow==13.0.0
+ + pluggy==1.6.0
+ + proto-plus==1.28.0
+ + protobuf==5.29.6
+ + psutil==7.2.2
+ + pyasn1==0.6.5
+ + pyasn1-modules==0.4.2
+ + pybase64==1.4.3
+ + pycparser==3.0
+ + pydantic==2.13.4
+ + pydantic-core==2.46.4
+ + pygments==2.20.0
+ + pyjwt==2.15.1
+ + pyparsing==3.3.2
+ + pyqir==0.12.6
+ + pyquil==4.17.0
+ + pyspnego==0.12.1
+ + pytest==9.0.3
+ + pytest-asyncio==1.4.0
+ + python-dateutil==2.9.0.post0
+ + python-rapidjson==1.23
+ + pytket==2.18.0
+ + pytket-qir==2.0.0
+ + pytket-qiskit==0.77.0
+ + pytket-quantinuum==0.59.1
+ + pytz==2026.2
+ + pyyaml==6.0.3
+ + pyzmq==27.1.0
+ + qcs-api-client-common==0.17.5
+ + qcs-sdk-python==0.21.22
+ + qdk==1.33.0
+ + qiskit==2.4.1
+ + qiskit-aer==0.17.2
+ + qiskit-ibm-runtime==0.47.0
+ + qiskit-qasm3-import==0.6.0
+ + qsharp==1.31.0
+ + quil==0.17.0
+ + qutip==5.3.1
+ + qwasm==1.0.1
+ + requests==2.34.2
+ + requests-ntlm==1.3.0
+ + requests-oauthlib==2.0.0
+ + rich==15.0.0
+ + rpcq==3.11.0
+ + ruamel-yaml==0.19.1
+ + ruff==0.17.6
+ + rustworkx==0.17.1
+ + s3transfer==0.18.0
+ + samplomatic==0.19.0
+ + scipy==1.17.1
+ + scipy-openblas32==0.3.33.0.0
+ + setuptools==84.2.1
+ + six==1.17.0
+ + sortedcontainers==2.4.0
+ + stevedore==5.8.0
+ + structlog==25.5.0
+ + symengine==0.14.1
+ + sympy==1.14.0
+ + temporalio==1.27.2
+ + termcolor==3.3.0
+ + tomlkit==0.15.0
+ + tqdm==4.67.3
+ + typedunits==0.0.2
+ + types-deprecated==1.3.1.20260520
+ + types-protobuf==6.32.1.20260221
+ + typing-extensions==4.15.0
+ + typing-inspection==0.4.2
+ + tzdata==2026.2
+ + urllib3==2.8.0
+ + wrapt==2.2.1
+PASS seed 0: seed and trial count
+PASS seed 0: pinned commit
+PASS seed 0: clean worktree
+PASS seed 0: uv.lock hash
+PASS seed 0: harness hash
+PASS seed 0: Python 3.12
+PASS seed 0: 12 implementations
+PASS seed 0: 3600 comparisons executed
+PASS seed 0: 3600 comparisons agree
+PASS seed 0: simulate 300/300
+PASS seed 0: dict 300/300
+PASS seed 0: qasm2 300/300
+PASS seed 0: qasm3 300/300
+PASS seed 0: qiskit_rt 300/300
+PASS seed 0: cirq_rt 300/300
+PASS seed 0: pennylane_rt 300/300
+PASS seed 0: pyquil_rt 300/300
+PASS seed 0: braket_rt 300/300
+PASS seed 0: qiskit_sim 300/300
+PASS seed 0: cirq_sim 300/300
+PASS seed 0: pennylane_sim 300/300
+PASS seed 0: widen_counts 205/205
+PASS seed 0: unnormalized_plus_orthogonal rejected on every circuit
+PASS seed 0: scaled_by_2 rejected on every circuit
+PASS seed 0: nan_component rejected on every circuit
+PASS seed 0: inf_component rejected on every circuit
+PASS seed 0: perturbed_2e-7 rejected on every circuit
+PASS seed 0: global_phase accepted on every circuit
+PASS seed 0: perturbed_5e-8 accepted on every circuit
+PASS seed 0: fixed-probe verdicts
+PASS seed 0: harness reports no failures
+PASS seed 1: seed and trial count
+PASS seed 1: pinned commit
+PASS seed 1: clean worktree
+PASS seed 1: uv.lock hash
+PASS seed 1: harness hash
+PASS seed 1: Python 3.12
+PASS seed 1: 12 implementations
+PASS seed 1: 3600 comparisons executed
+PASS seed 1: 3600 comparisons agree
+PASS seed 1: simulate 300/300
+PASS seed 1: dict 300/300
+PASS seed 1: qasm2 300/300
+PASS seed 1: qasm3 300/300
+PASS seed 1: qiskit_rt 300/300
+PASS seed 1: cirq_rt 300/300
+PASS seed 1: pennylane_rt 300/300
+PASS seed 1: pyquil_rt 300/300
+PASS seed 1: braket_rt 300/300
+PASS seed 1: qiskit_sim 300/300
+PASS seed 1: cirq_sim 300/300
+PASS seed 1: pennylane_sim 300/300
+PASS seed 1: widen_counts 211/211
+PASS seed 1: unnormalized_plus_orthogonal rejected on every circuit
+PASS seed 1: scaled_by_2 rejected on every circuit
+PASS seed 1: nan_component rejected on every circuit
+PASS seed 1: inf_component rejected on every circuit
+PASS seed 1: perturbed_2e-7 rejected on every circuit
+PASS seed 1: global_phase accepted on every circuit
+PASS seed 1: perturbed_5e-8 accepted on every circuit
+PASS seed 1: fixed-probe verdicts
+PASS seed 1: harness reports no failures
+PASS seed 2: seed and trial count
+PASS seed 2: pinned commit
+PASS seed 2: clean worktree
+PASS seed 2: uv.lock hash
+PASS seed 2: harness hash
+PASS seed 2: Python 3.12
+PASS seed 2: 12 implementations
+PASS seed 2: 3600 comparisons executed
+PASS seed 2: 3600 comparisons agree
+PASS seed 2: simulate 300/300
+PASS seed 2: dict 300/300
+PASS seed 2: qasm2 300/300
+PASS seed 2: qasm3 300/300
+PASS seed 2: qiskit_rt 300/300
+PASS seed 2: cirq_rt 300/300
+PASS seed 2: pennylane_rt 300/300
+PASS seed 2: pyquil_rt 300/300
+PASS seed 2: braket_rt 300/300
+PASS seed 2: qiskit_sim 300/300
+PASS seed 2: cirq_sim 300/300
+PASS seed 2: pennylane_sim 300/300
+PASS seed 2: widen_counts 209/209
+PASS seed 2: unnormalized_plus_orthogonal rejected on every circuit
+PASS seed 2: scaled_by_2 rejected on every circuit
+PASS seed 2: nan_component rejected on every circuit
+PASS seed 2: inf_component rejected on every circuit
+PASS seed 2: perturbed_2e-7 rejected on every circuit
+PASS seed 2: global_phase accepted on every circuit
+PASS seed 2: perturbed_5e-8 accepted on every circuit
+PASS seed 2: fixed-probe verdicts
+PASS seed 2: harness reports no failures
+93/93 acceptance conditions hold
+observations matching registered reference:
+2530 passed, 21 skipped, 1 deselected, 2 xfailed, 644 warnings in 164.13s (0:02:44)
+1 passed in 2.93s
+replay status: 0 (0 = every acceptance condition and the pinned suite hold)
+860b6aa4c11f47588bcefd85861943cf78895592f57ab5f3a3853d3d1659d78b  /home/dan/rlt-marqov-001a-replay/evidence-seed0.json
+4b5de8d984240d8d90b1cb18a00d50766e05fdc6ee87461d3926dfddec37faa6  /home/dan/rlt-marqov-001a-replay/evidence-seed1.json
+290ce9bb5314582795da78a93f76de6d75dba05b3eff810b014db116fc8e7bea  /home/dan/rlt-marqov-001a-replay/evidence-seed2.json
+107e2f7d1c2929a06c38ad35b7d5e9d760817b2b419c220a9660e81a5d00dda3  /home/dan/rlt-marqov-001a-replay/acceptance.txt
+dd7666c33e616a516d32576542801dc4d772e66772283e82d7eedb6339714c91  /home/dan/rlt-marqov-001a-replay/suite.txt

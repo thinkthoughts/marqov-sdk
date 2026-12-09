@@ -1,0 +1,14 @@
+commit ce175c1335630a5789f86b30ca0ec0bdcd8884e6
+Author:     Dan Hawkley <thinkthoughts@users.noreply.github.com>
+AuthorDate: Tue Dec 8 15:18:56 2026 -0700
+Commit:     Dan Hawkley <dan@triplettrustprotocol.net>
+CommitDate: Wed Dec 9 20:44:02 2026 +0000
+
+    fix(local): refuse a zero-width circuit instead of keying its shots as '0'
+    
+    Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+    Claude-Session: https://claude.ai/code/session_01BTdQDScfkPxE7sYDbUfG34
+
+ marqov/executors/local.py |  9 ++++++++-
+ tests/test_executors.py   | 14 ++++++++++++++
+ 2 files changed, 22 insertions(+), 1 deletion(-)

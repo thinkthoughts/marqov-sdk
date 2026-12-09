@@ -1,0 +1,95 @@
+PASS seed 0: seed and trial count
+PASS seed 0: pinned commit
+PASS seed 0: clean worktree
+PASS seed 0: uv.lock hash
+PASS seed 0: harness hash
+PASS seed 0: Python 3.12
+PASS seed 0: 12 implementations
+PASS seed 0: 3600 comparisons executed
+PASS seed 0: 3600 comparisons agree
+PASS seed 0: simulate 300/300
+PASS seed 0: dict 300/300
+PASS seed 0: qasm2 300/300
+PASS seed 0: qasm3 300/300
+PASS seed 0: qiskit_rt 300/300
+PASS seed 0: cirq_rt 300/300
+PASS seed 0: pennylane_rt 300/300
+PASS seed 0: pyquil_rt 300/300
+PASS seed 0: braket_rt 300/300
+PASS seed 0: qiskit_sim 300/300
+PASS seed 0: cirq_sim 300/300
+PASS seed 0: pennylane_sim 300/300
+PASS seed 0: widen_counts 205/205
+PASS seed 0: unnormalized_plus_orthogonal rejected on every circuit
+PASS seed 0: scaled_by_2 rejected on every circuit
+PASS seed 0: nan_component rejected on every circuit
+PASS seed 0: inf_component rejected on every circuit
+PASS seed 0: perturbed_2e-7 rejected on every circuit
+PASS seed 0: global_phase accepted on every circuit
+PASS seed 0: perturbed_5e-8 accepted on every circuit
+PASS seed 0: fixed-probe verdicts
+PASS seed 0: harness reports no failures
+PASS seed 1: seed and trial count
+PASS seed 1: pinned commit
+PASS seed 1: clean worktree
+PASS seed 1: uv.lock hash
+PASS seed 1: harness hash
+PASS seed 1: Python 3.12
+PASS seed 1: 12 implementations
+PASS seed 1: 3600 comparisons executed
+PASS seed 1: 3600 comparisons agree
+PASS seed 1: simulate 300/300
+PASS seed 1: dict 300/300
+PASS seed 1: qasm2 300/300
+PASS seed 1: qasm3 300/300
+PASS seed 1: qiskit_rt 300/300
+PASS seed 1: cirq_rt 300/300
+PASS seed 1: pennylane_rt 300/300
+PASS seed 1: pyquil_rt 300/300
+PASS seed 1: braket_rt 300/300
+PASS seed 1: qiskit_sim 300/300
+PASS seed 1: cirq_sim 300/300
+PASS seed 1: pennylane_sim 300/300
+PASS seed 1: widen_counts 211/211
+PASS seed 1: unnormalized_plus_orthogonal rejected on every circuit
+PASS seed 1: scaled_by_2 rejected on every circuit
+PASS seed 1: nan_component rejected on every circuit
+PASS seed 1: inf_component rejected on every circuit
+PASS seed 1: perturbed_2e-7 rejected on every circuit
+PASS seed 1: global_phase accepted on every circuit
+PASS seed 1: perturbed_5e-8 accepted on every circuit
+PASS seed 1: fixed-probe verdicts
+PASS seed 1: harness reports no failures
+PASS seed 2: seed and trial count
+PASS seed 2: pinned commit
+PASS seed 2: clean worktree
+PASS seed 2: uv.lock hash
+PASS seed 2: harness hash
+PASS seed 2: Python 3.12
+PASS seed 2: 12 implementations
+PASS seed 2: 3600 comparisons executed
+PASS seed 2: 3600 comparisons agree
+PASS seed 2: simulate 300/300
+PASS seed 2: dict 300/300
+PASS seed 2: qasm2 300/300
+PASS seed 2: qasm3 300/300
+PASS seed 2: qiskit_rt 300/300
+PASS seed 2: cirq_rt 300/300
+PASS seed 2: pennylane_rt 300/300
+PASS seed 2: pyquil_rt 300/300
+PASS seed 2: braket_rt 300/300
+PASS seed 2: qiskit_sim 300/300
+PASS seed 2: cirq_sim 300/300
+PASS seed 2: pennylane_sim 300/300
+PASS seed 2: widen_counts 209/209
+PASS seed 2: unnormalized_plus_orthogonal rejected on every circuit
+PASS seed 2: scaled_by_2 rejected on every circuit
+PASS seed 2: nan_component rejected on every circuit
+PASS seed 2: inf_component rejected on every circuit
+PASS seed 2: perturbed_2e-7 rejected on every circuit
+PASS seed 2: global_phase accepted on every circuit
+PASS seed 2: perturbed_5e-8 accepted on every circuit
+PASS seed 2: fixed-probe verdicts
+PASS seed 2: harness reports no failures
+93/93 acceptance conditions hold
+observations matching registered reference:

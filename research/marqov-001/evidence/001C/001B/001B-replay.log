@@ -1,0 +1,44 @@
+Wed Dec  9 20:25:41 UTC 2026
+Linux srv838187 6.8.0-138-generic #138~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Aug  7 13:43:15 UTC  x86_64 x86_64 x86_64 GNU/Linux
+leanprover/lean4:v4.25.0
+info: Version 4.5.0 of elan is available! Use `elan self update` to update.
+info: downloading https://releases.lean-lang.org/lean4/v4.25.0/lean-4.25.0-linux.tar.zst
+info: installing /home/dan/.elan/toolchains/leanprover--lean4---v4.25.0
+Lean (version 4.25.0, x86_64-unknown-linux-gnu, commit cdd38ac5115bdeec5f609e9126cce00f51ae88b3, Release)
+RLTMarqov001B.lean: OK
+Audit.lean: OK
+Table.lean: OK
+correspondence.py: OK
+lean-table.txt: OK
+lakefile.toml: OK
+lean-toolchain: OK
+001B INPUT INTEGRITY: PASS
+info: RLTMarqov001B: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+✔ [2/3] Built RLTMarqov001B (2.1s)
+Build completed successfully (3 jobs).
+axioms identical
+RLTMarqov001B.lean: OK
+Audit.lean: OK
+Table.lean: OK
+correspondence.py: OK
+lean-table.txt: OK
+lakefile.toml: OK
+lean-toolchain: OK
+001B REGENERATED MANIFEST: PASS
+differs: n=0 k=0 lean='' python='0'
+n= 0 agree 0/1
+n= 1 agree 2/2
+n= 2 agree 4/4
+n= 3 agree 8/8
+n= 4 agree 16/16
+n= 5 agree 32/32
+n= 6 agree 64/64
+n= 7 agree 128/128
+n= 8 agree 256/256
+n= 9 agree 512/512
+n=10 agree 1024/1024
+expected pattern (agree for n>=1, differ only at n=0, k=0): True
+CORRESPONDENCE EXIT: 0
+Wed Dec  9 20:26:37 UTC 2026
+001B INDEPENDENT REPLAY: PASS

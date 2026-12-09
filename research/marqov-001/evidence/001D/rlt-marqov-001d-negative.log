@@ -1,0 +1,34 @@
+FF.                                                                      [100%]
+=================================== FAILURES ===================================
+________ TestLocalExecutor.test_zero_width_circuit_is_refused[circuit0] ________
+
+self = <tests.test_executors.TestLocalExecutor object at 0x74c4d9623380>
+circuit = Circuit(qubits=0, gates=0)
+
+    @pytest.mark.asyncio
+    @pytest.mark.parametrize("circuit", [Circuit(), Circuit(num_qubits=0)])
+    async def test_zero_width_circuit_is_refused(self, circuit: Circuit) -> None:
+        """A circuit with no qubits is refused, not sampled as a one-qubit '0'."""
+>       with pytest.raises(ValueError, match="no qubits"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_executors.py:142: Failed
+________ TestLocalExecutor.test_zero_width_circuit_is_refused[circuit1] ________
+
+self = <tests.test_executors.TestLocalExecutor object at 0x74c4d9623470>
+circuit = Circuit(qubits=0, gates=0)
+
+    @pytest.mark.asyncio
+    @pytest.mark.parametrize("circuit", [Circuit(), Circuit(num_qubits=0)])
+    async def test_zero_width_circuit_is_refused(self, circuit: Circuit) -> None:
+        """A circuit with no qubits is refused, not sampled as a one-qubit '0'."""
+>       with pytest.raises(ValueError, match="no qubits"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE <class 'ValueError'>
+
+tests/test_executors.py:142: Failed
+=========================== short test summary info ============================
+FAILED tests/test_executors.py::TestLocalExecutor::test_zero_width_circuit_is_refused[circuit0]
+FAILED tests/test_executors.py::TestLocalExecutor::test_zero_width_circuit_is_refused[circuit1]
+2 failed, 1 passed, 123 deselected in 3.46s

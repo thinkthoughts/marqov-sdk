@@ -1,0 +1,194 @@
+.....................sssssssssssssssss.................................. [  2%]
+........................................................................ [  5%]
+........................................................................ [  8%]
+........................................................................ [ 11%]
+........................................................................ [ 14%]
+........................................................................ [ 16%]
+........................................................................ [ 19%]
+........................................................................ [ 22%]
+........................................................................ [ 25%]
+........................................................................ [ 28%]
+........................................................................ [ 31%]
+........................................................................ [ 33%]
+........................................................................ [ 36%]
+........................................................................ [ 39%]
+........................................................................ [ 42%]
+........................................................................ [ 45%]
+........................................................................ [ 47%]
+........................................................................ [ 50%]
+........................................................................ [ 53%]
+........................................................................ [ 56%]
+........................................................................ [ 59%]
+..............................................................xx........ [ 62%]
+........................................................................ [ 64%]
+........................................................................ [ 67%]
+........................................................................ [ 70%]
+........................................................................ [ 73%]
+........................................................................ [ 76%]
+........................................................................ [ 78%]
+........................................................................ [ 81%]
+........................................................................ [ 84%]
+........................................................................ [ 87%]
+........................................................................ [ 90%]
+........................................................................ [ 93%]
+........................................................................ [ 95%]
+........................................................................ [ 98%]
+................................                                         [100%]
+=============================== warnings summary ===============================
+../rlt-marqov-001a-replay/marqov-sdk/.venv/lib/python3.12/site-packages/azure/quantum/qiskit/backends/ionq.py:10
+  /home/dan/rlt-marqov-001a-replay/marqov-sdk/.venv/lib/python3.12/site-packages/azure/quantum/qiskit/backends/ionq.py:10: DeprecationWarning: The 'qsharp' package is deprecated and will be removed in a future release. Please use the 'qdk' package instead. See https://github.com/microsoft/qdk/wiki/Migrating-from-qsharp-to-qdk for migration guidance.
+    from qsharp import TargetProfile
+
+tests/qutip/test_record.py::test_record_mcsolve_seeds_round_trip_reproduces_parallel_to_tolerance
+tests/qutip/test_record.py::test_record_mcsolve_seeds_round_trip_reproduces_parallel_to_tolerance
+tests/qutip/test_record.py::test_record_mcsolve_seeds_round_trip_reproduces_parallel_to_tolerance
+tests/qutip/test_record.py::test_record_mcsolve_seeds_round_trip_reproduces_parallel_to_tolerance
+tests/qutip/test_record.py::test_record_mcsolve_seeds_round_trip_reproduces_parallel_to_tolerance
+tests/qutip/test_record.py::test_record_mcsolve_seeds_round_trip_reproduces_parallel_to_tolerance
+tests/qutip/test_record.py::test_record_mcsolve_seeds_round_trip_reproduces_parallel_to_tolerance
+tests/qutip/test_record.py::test_record_mcsolve_seeds_round_trip_reproduces_parallel_to_tolerance
+  /home/dan/.local/share/uv/python/cpython-3.12.16-linux-x86_64-gnu/lib/python3.12/multiprocessing/popen_fork.py:66: DeprecationWarning: This process (pid=2489761) is multi-threaded, use of fork() may lead to deadlocks in the child.
+    self.pid = os.fork()
+
+tests/test_azure_provider_route.py: 416 warnings
+  /home/dan/rlt-marqov-001a-replay/marqov-sdk/.venv/lib/python3.12/site-packages/azure/quantum/qiskit/provider.py:136: DeprecationWarning: AzureBackendBase.configuration() is deprecated and will be removed from the SDK.
+    config = backend.configuration().to_dict()
+
+tests/test_azure_provider_route.py: 25 warnings
+  /home/dan/rlt-marqov-001a-replay/marqov-sdk/.venv/lib/python3.12/site-packages/azure/quantum/qiskit/provider.py:202: DeprecationWarning: AzureBackendBase.configuration() is deprecated and will be removed from the SDK.
+    config = backend.configuration().to_dict()
+
+tests/test_azure_provider_route.py: 25 warnings
+  /home/dan/rlt-marqov-001a-replay/marqov-sdk/.venv/lib/python3.12/site-packages/azure/quantum/qiskit/provider.py:173: DeprecationWarning: AzureBackendBase.configuration() is deprecated and will be removed from the SDK.
+    backend.configuration().to_dict(), {"is_default": True}
+
+tests/test_backend_params.py::test_factory_azure_accepts_deprecated_spellings_with_warning
+  /home/dan/rlt-marqov-001d/tests/test_backend_params.py:267: DeprecationWarning: Backend param 'azure_resource_group' is deprecated; use 'resource_group' instead.
+    executor = ExecutorFactory.create_executor(
+
+tests/test_backend_params.py::test_factory_azure_accepts_deprecated_spellings_with_warning
+  /home/dan/rlt-marqov-001d/tests/test_backend_params.py:267: DeprecationWarning: Backend param 'azure_workspace_name' is deprecated; use 'workspace_name' instead.
+    executor = ExecutorFactory.create_executor(
+
+tests/test_backend_params.py::test_factory_azure_accepts_deprecated_spellings_with_warning
+  /home/dan/rlt-marqov-001d/tests/test_backend_params.py:267: DeprecationWarning: Backend param 'azure_location' is deprecated; use 'location' instead.
+    executor = ExecutorFactory.create_executor(
+
+tests/test_backend_params.py: 4 warnings
+tests/test_circuits.py: 63 warnings
+tests/test_cunqa_qpe_reference_circuit.py: 5 warnings
+tests/test_declared_width.py: 8 warnings
+tests/test_device_integration.py: 12 warnings
+tests/test_ibm_executor_qualification.py: 8 warnings
+tests/test_platform_wire_format.py: 15 warnings
+tests/test_sparse_qubit_width.py: 18 warnings
+  /home/dan/rlt-marqov-001a-replay/marqov-sdk/.venv/lib/python3.12/site-packages/stevedore/extension.py:340: DeprecationWarning: Since backends now support running jobs that contain both fractional gates and dynamic circuit, IBMFractionalTranslationPlugin is deprecated as of qiskit-ibm-runtime 0.42.0 and will be removed no sooner than 3 months after the release date. Use IBMDynamicFractionalTranslationPlugin instead.
+    obj = plugin(*invoke_args, **invoke_kwds)
+
+tests/test_backend_params.py::test_factory_ibm_accepts_deprecated_spellings_with_warning
+  /home/dan/rlt-marqov-001d/tests/test_backend_params.py:397: DeprecationWarning: Backend param 'ibm_channel' is deprecated; use 'channel' instead.
+    executor = ExecutorFactory.create_executor(
+
+tests/test_backend_params.py::test_factory_ibm_accepts_deprecated_spellings_with_warning
+  /home/dan/rlt-marqov-001d/tests/test_backend_params.py:397: DeprecationWarning: Backend param 'ibm_token' is deprecated; use 'token' instead.
+    executor = ExecutorFactory.create_executor(
+
+tests/test_braket_native.py::test_non_braket_paths_cannot_ignore_physical_intent[ibm-params2]
+  /home/dan/rlt-marqov-001d/tests/test_braket_native.py:218: DeprecationWarning: Backend param 'ibm_channel' is deprecated; use 'channel' instead.
+    device = MarqovDevice(backend, params)
+
+tests/test_braket_native.py::test_non_braket_paths_cannot_ignore_physical_intent[azure-params3]
+  /home/dan/rlt-marqov-001d/tests/test_braket_native.py:218: DeprecationWarning: Backend param 'azure_subscription_id' is deprecated; use 'subscription_id' instead.
+    device = MarqovDevice(backend, params)
+
+tests/test_cunqa_qpe_reference_circuit.py::test_qpe_exponent_convention_recovers_correct_phase_bin
+tests/test_cunqa_qpe_reference_circuit.py::test_from_qiskit_round_trip_still_recovers_correct_phase_bin
+  /home/dan/rlt-marqov-001d/tests/_qpe_reference.py:35: DeprecationWarning: The class ``qiskit.circuit.library.basis_change.qft.QFT`` is deprecated as of Qiskit 2.1. It will be removed in Qiskit 3.0. ('Use qiskit.circuit.library.QFTGate or qiskit.synthesis.qft.synth_qft_full instead, for access to all previous arguments.',)
+    qc.append(QFT(n_counting_qubits, inverse=True), range(n_counting_qubits))
+
+tests/test_cunqa_qpe_reference_circuit.py::test_qpe_exponent_convention_recovers_correct_phase_bin
+tests/test_cunqa_qpe_reference_circuit.py::test_from_qiskit_round_trip_still_recovers_correct_phase_bin
+  /home/dan/rlt-marqov-001a-replay/marqov-sdk/.venv/lib/python3.12/site-packages/qiskit/circuit/library/basis_change/qft.py:108: DeprecationWarning: The class ``qiskit.circuit.library.blueprintcircuit.BlueprintCircuit`` is deprecated as of Qiskit 2.1. It will be removed in Qiskit 3.0. There is no direct replacement other than the QuantumCircuit class.
+    super().__init__(name=name)
+
+tests/test_device_integration.py::TestToBackendFormat::test_local_ignores_stray_ibm_credentials
+  /home/dan/rlt-marqov-001d/tests/test_device_integration.py:105: DeprecationWarning: Backend param 'ibm_token' is deprecated; use 'token' instead.
+    device = MarqovDevice(
+
+tests/test_device_integration.py::TestToBackendFormat::test_azure_produces_qiskit_with_measurements
+  /home/dan/rlt-marqov-001d/tests/test_device_integration.py:116: DeprecationWarning: Backend param 'azure_subscription_id' is deprecated; use 'subscription_id' instead.
+    azure_device = MarqovDevice(
+
+tests/test_device_integration.py::TestToBackendFormat::test_azure_produces_qiskit_with_measurements
+  /home/dan/rlt-marqov-001d/tests/test_device_integration.py:116: DeprecationWarning: Backend param 'azure_resource_group' is deprecated; use 'resource_group' instead.
+    azure_device = MarqovDevice(
+
+tests/test_device_integration.py::TestToBackendFormat::test_azure_produces_qiskit_with_measurements
+  /home/dan/rlt-marqov-001d/tests/test_device_integration.py:116: DeprecationWarning: Backend param 'azure_workspace_name' is deprecated; use 'workspace_name' instead.
+    azure_device = MarqovDevice(
+
+tests/test_device_integration.py::TestRunIntegration::test_run_local_with_stray_ibm_credentials
+  /home/dan/rlt-marqov-001d/tests/test_device_integration.py:155: DeprecationWarning: Backend param 'ibm_token' is deprecated; use 'token' instead.
+    device = MarqovDevice(
+
+tests/test_device_integration.py::TestRunIBMBranch::test_run_returns_counts_with_qubit0_leftmost
+tests/test_device_integration.py::TestRunIBMBranch::test_run_agrees_with_ibm_executor_extraction
+tests/test_device_integration.py::TestRunIBMBranch::test_unresolvable_register_raises_with_field_names
+tests/test_device_integration.py::TestRunIBMBranch::test_multiple_classical_registers_raise
+  /home/dan/rlt-marqov-001d/tests/test_device_integration.py:371: DeprecationWarning: Backend param 'ibm_token' is deprecated; use 'token' instead.
+    return MarqovDevice(
+
+tests/test_device_run_options.py::test_non_cloud_braket_paths_refuse_every_option[options0-ibm-params2]
+tests/test_device_run_options.py::test_non_cloud_braket_paths_refuse_every_option[options1-ibm-params2]
+tests/test_device_run_options.py::test_non_cloud_braket_paths_refuse_every_option[options2-ibm-params2]
+  /home/dan/rlt-marqov-001d/tests/test_device_run_options.py:99: DeprecationWarning: Backend param 'ibm_channel' is deprecated; use 'channel' instead.
+    device = MarqovDevice(backend, params)
+
+tests/test_device_run_options.py::test_non_cloud_braket_paths_refuse_every_option[options0-azure-params3]
+tests/test_device_run_options.py::test_non_cloud_braket_paths_refuse_every_option[options1-azure-params3]
+tests/test_device_run_options.py::test_non_cloud_braket_paths_refuse_every_option[options2-azure-params3]
+  /home/dan/rlt-marqov-001d/tests/test_device_run_options.py:99: DeprecationWarning: Backend param 'azure_subscription_id' is deprecated; use 'subscription_id' instead.
+    device = MarqovDevice(backend, params)
+
+tests/test_ibm_channel.py::test_ibm_defaults_to_ibm_quantum_platform_channel
+  /home/dan/rlt-marqov-001d/tests/test_ibm_channel.py:108: DeprecationWarning: Backend param 'ibm_instance' is deprecated; use 'instance' instead.
+    device = MarqovDevice(
+
+tests/test_ibm_channel.py::test_ibm_defaults_to_ibm_quantum_platform_channel
+  /home/dan/rlt-marqov-001d/tests/test_ibm_channel.py:108: DeprecationWarning: Backend param 'ibm_token' is deprecated; use 'token' instead.
+    device = MarqovDevice(
+
+tests/test_ibm_channel.py::test_ibm_honors_explicit_channel
+  /home/dan/rlt-marqov-001d/tests/test_ibm_channel.py:126: DeprecationWarning: Backend param 'ibm_channel' is deprecated; use 'channel' instead.
+    device = MarqovDevice(
+
+tests/test_ibm_channel.py::test_ibm_honors_explicit_channel
+  /home/dan/rlt-marqov-001d/tests/test_ibm_channel.py:126: DeprecationWarning: Backend param 'ibm_instance' is deprecated; use 'instance' instead.
+    device = MarqovDevice(
+
+tests/test_ibm_channel.py::test_ibm_honors_explicit_channel
+  /home/dan/rlt-marqov-001d/tests/test_ibm_channel.py:126: DeprecationWarning: Backend param 'ibm_token' is deprecated; use 'token' instead.
+    device = MarqovDevice(
+
+tests/test_ibm_channel.py::test_ibm_omits_legacy_instance_when_absent
+  /home/dan/rlt-marqov-001d/tests/test_ibm_channel.py:143: DeprecationWarning: Backend param 'ibm_token' is deprecated; use 'token' instead.
+    device = MarqovDevice("ibm_brisbane", {"backend": "ibm_brisbane", "ibm_token": "tok"})
+
+tests/test_ibm_channel.py::test_ibm_empty_instance_string_is_omitted
+  /home/dan/rlt-marqov-001d/tests/test_ibm_channel.py:158: DeprecationWarning: Backend param 'ibm_token' is deprecated; use 'token' instead.
+    device = MarqovDevice(
+
+tests/test_ibm_channel.py::test_device_translates_stored_legacy_values
+  /home/dan/rlt-marqov-001d/tests/test_ibm_channel.py:171: DeprecationWarning: Backend param 'ibm_channel' is deprecated; use 'channel' instead.
+    device = MarqovDevice(
+
+tests/test_ibm_channel.py::test_device_translates_stored_legacy_values
+  /home/dan/rlt-marqov-001d/tests/test_ibm_channel.py:171: DeprecationWarning: Backend param 'ibm_instance' is deprecated; use 'instance' instead.
+    device = MarqovDevice(
+
+tests/test_ibm_channel.py::test_device_translates_stored_legacy_values
+  /home/dan/rlt-marqov-001d/tests/test_ibm_channel.py:171: DeprecationWarning: Backend param 'ibm_token' is deprecated; use 'token' instead.
+    device = MarqovDevice(
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+2533 passed, 21 skipped, 1 deselected, 2 xfailed, 644 warnings in 147.09s (0:02:27)

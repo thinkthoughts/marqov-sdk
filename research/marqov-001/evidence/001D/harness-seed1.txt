@@ -1,0 +1,42 @@
+Verified import: /home/dan/rlt-marqov-001d/marqov/__init__.py
+Verified import: /home/dan/rlt-marqov-001d/marqov/circuits.py
+Verified import: /home/dan/rlt-marqov-001d/marqov/executors/local.py
+implementation  executed agree exact-phase restored errors max-distance
+simulate             300   300         138        0      0     6.67e-16
+dict                 300   300         138        0      0     6.67e-16
+qasm2                300   300         138        0      0     6.67e-16
+qasm3                300   300         138        0      0     6.67e-16
+qiskit_rt            300   300         138        0      0     6.67e-16
+cirq_rt              300   300         139        0      0     6.67e-16
+pennylane_rt         300   300         138        0      0     6.67e-16
+pyquil_rt            300   300         138       85      0     6.67e-16
+braket_rt            300   300         138       85      0     6.67e-16
+qiskit_sim           300   300         300        0      0     2.22e-16
+cirq_sim             300   300         101        0      0     7.11e-16
+pennylane_sim        300   300         300        0      0     2.27e-16
+widen_counts         211   211  (circuits with identity wires)
+negative controls (random circuits): accepted/executed
+  qubit_order_reversed             80/300
+  rotation_sign_flipped           142/300
+  last_gate_dropped               116/300
+  extra_x_on_qubit0                13/300
+  unnormalized_plus_orthogonal      0/300
+  scaled_by_2                       0/300
+  nan_component                     0/300
+  inf_component                     0/300
+  perturbed_2e-7                    0/300
+  perturbed_5e-8                  300/300
+  global_phase                    300/300
+negative controls (fixed probes): accepted?
+  qubit_order_reversed           False  ok
+  rotation_sign_flipped          False  ok
+  last_gate_dropped              False  ok
+  extra_x_on_qubit0              False  ok
+  unnormalized_plus_orthogonal   False  ok
+  scaled_by_2                    False  ok
+  global_phase                   True   ok
+  nan_component                  False  ok
+  inf_component                  False  ok
+  perturbed_2e-7                 False  ok
+  perturbed_5e-8                 True   ok
+TOTAL comparisons executed 3600, agreed 3600; unexplained failures: none

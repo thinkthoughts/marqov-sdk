@@ -1,0 +1,11 @@
+'RLTMarqov001B.allBits_length' depends on axioms: [propext, Quot.sound]
+'RLTMarqov001B.mem_allBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLTMarqov001B.allBits_nodup' depends on axioms: [propext, Quot.sound]
+'RLTMarqov001B.zero_length_unique' does not depend on any axioms
+'RLTMarqov001B.one_char_key_not_width_zero' depends on axioms: [propext]
+'RLTMarqov001B.toBits_length' depends on axioms: [propext]
+'RLTMarqov001B.toBits_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RLTMarqov001B.toBits_injective' depends on axioms: [propext, Quot.sound]
+'RLTMarqov001B.total_zero_width' depends on axioms: [propext]
+'RLTMarqov001B.conserving_zero_width_iff' depends on axioms: [propext]
+'RLTMarqov001B.empty_counts_conserve_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

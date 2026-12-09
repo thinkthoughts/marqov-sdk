@@ -1,0 +1,201 @@
+{
+ "record": "RLT-MARQOV-001A",
+ "trials": 300,
+ "seed": 2,
+ "tolerance": 1e-07,
+ "environment": {
+  "marqov_commit": "ce175c1335630a5789f86b30ca0ec0bdcd8884e6",
+  "worktree_clean": true,
+  "uv_lock_sha256": "37acf14504e9363c8cdf4f14a9be59a8349d2ec18eed1d57a1a1b5a413bb4774",
+  "python": "3.12.16",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.35",
+  "packages": {
+   "marqov-quantumflow": "1.0.2",
+   "numpy": "2.3.5",
+   "qiskit": "2.4.1",
+   "cirq-core": "1.6.1",
+   "pennylane": "0.45.1",
+   "pyquil": "4.17.0",
+   "amazon-braket-sdk": "1.127.8",
+   "pytket": "2.18.0"
+  },
+  "harness_sha256": "7851c9c3af157d2b7090a03fc70f2b87419334194fa949c536fc7213b7b61e3f"
+ },
+ "implementations": {
+  "simulate": {
+   "executed": 300,
+   "agree": 300,
+   "exact_phase": 131,
+   "restored": 0,
+   "errors": 0,
+   "max_aligned_distance": 7.602e-16,
+   "examples": []
+  },
+  "dict": {
+   "executed": 300,
+   "agree": 300,
+   "exact_phase": 131,
+   "restored": 0,
+   "errors": 0,
+   "max_aligned_distance": 7.602e-16,
+   "examples": []
+  },
+  "qasm2": {
+   "executed": 300,
+   "agree": 300,
+   "exact_phase": 131,
+   "restored": 0,
+   "errors": 0,
+   "max_aligned_distance": 7.14e-16,
+   "examples": []
+  },
+  "qasm3": {
+   "executed": 300,
+   "agree": 300,
+   "exact_phase": 131,
+   "restored": 0,
+   "errors": 0,
+   "max_aligned_distance": 7.14e-16,
+   "examples": []
+  },
+  "qiskit_rt": {
+   "executed": 300,
+   "agree": 300,
+   "exact_phase": 131,
+   "restored": 0,
+   "errors": 0,
+   "max_aligned_distance": 7.14e-16,
+   "examples": []
+  },
+  "cirq_rt": {
+   "executed": 300,
+   "agree": 300,
+   "exact_phase": 130,
+   "restored": 0,
+   "errors": 0,
+   "max_aligned_distance": 9.109e-16,
+   "examples": []
+  },
+  "pennylane_rt": {
+   "executed": 300,
+   "agree": 300,
+   "exact_phase": 131,
+   "restored": 0,
+   "errors": 0,
+   "max_aligned_distance": 7.602e-16,
+   "examples": []
+  },
+  "pyquil_rt": {
+   "executed": 300,
+   "agree": 300,
+   "exact_phase": 131,
+   "restored": 68,
+   "errors": 0,
+   "max_aligned_distance": 7.602e-16,
+   "examples": []
+  },
+  "braket_rt": {
+   "executed": 300,
+   "agree": 300,
+   "exact_phase": 131,
+   "restored": 68,
+   "errors": 0,
+   "max_aligned_distance": 7.602e-16,
+   "examples": []
+  },
+  "qiskit_sim": {
+   "executed": 300,
+   "agree": 300,
+   "exact_phase": 300,
+   "restored": 0,
+   "errors": 0,
+   "max_aligned_distance": 2.331e-16,
+   "examples": []
+  },
+  "cirq_sim": {
+   "executed": 300,
+   "agree": 300,
+   "exact_phase": 84,
+   "restored": 0,
+   "errors": 0,
+   "max_aligned_distance": 8.474e-16,
+   "examples": []
+  },
+  "pennylane_sim": {
+   "executed": 300,
+   "agree": 300,
+   "exact_phase": 300,
+   "restored": 0,
+   "errors": 0,
+   "max_aligned_distance": 1.811e-16,
+   "examples": []
+  }
+ },
+ "widen_counts": {
+  "executed": 209,
+  "agree": 209,
+  "examples": []
+ },
+ "negative_controls_random": {
+  "qubit_order_reversed": {
+   "executed": 300,
+   "accepted": 99
+  },
+  "rotation_sign_flipped": {
+   "executed": 300,
+   "accepted": 150
+  },
+  "last_gate_dropped": {
+   "executed": 300,
+   "accepted": 121
+  },
+  "extra_x_on_qubit0": {
+   "executed": 300,
+   "accepted": 13
+  },
+  "unnormalized_plus_orthogonal": {
+   "executed": 300,
+   "accepted": 0
+  },
+  "scaled_by_2": {
+   "executed": 300,
+   "accepted": 0
+  },
+  "nan_component": {
+   "executed": 300,
+   "accepted": 0
+  },
+  "inf_component": {
+   "executed": 300,
+   "accepted": 0
+  },
+  "perturbed_2e-7": {
+   "executed": 300,
+   "accepted": 0
+  },
+  "perturbed_5e-8": {
+   "executed": 300,
+   "accepted": 300
+  },
+  "global_phase": {
+   "executed": 300,
+   "accepted": 300
+  }
+ },
+ "negative_controls_probes": {
+  "qubit_order_reversed": false,
+  "rotation_sign_flipped": false,
+  "last_gate_dropped": false,
+  "extra_x_on_qubit0": false,
+  "unnormalized_plus_orthogonal": false,
+  "scaled_by_2": false,
+  "global_phase": true,
+  "nan_component": false,
+  "inf_component": false,
+  "perturbed_2e-7": false,
+  "perturbed_5e-8": true
+ },
+ "total_executed": 3600,
+ "total_agreed": 3600,
+ "failures": []
+}
