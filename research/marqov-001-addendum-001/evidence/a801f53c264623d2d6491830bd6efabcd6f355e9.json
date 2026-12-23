@@ -1,0 +1,178 @@
+{
+ "python": "3.12.3",
+ "packages": {
+  "amazon-braket-sdk": "1.127.8",
+  "amazon-braket-default-simulator": "1.43.1",
+  "pennylane": "0.45.1"
+ },
+ "rows": [
+  {
+   "circuit": "Circuit()",
+   "path": "LocalExecutor",
+   "kind": "real",
+   "outcome": "returned",
+   "keys": [
+    "0"
+   ],
+   "shots": 10
+  },
+  {
+   "circuit": "Circuit()",
+   "path": "LightningExecutor",
+   "kind": "real",
+   "outcome": "raised",
+   "type": "ValueError",
+   "message": "LightningExecutor: the circuit has no gates, so nothing to measure.",
+   "raised_by": "marqov",
+   "at": "marqov/executors/lightning.py:460"
+  },
+  {
+   "circuit": "Circuit()",
+   "path": "MarqovDevice local",
+   "kind": "real",
+   "outcome": "raised",
+   "type": "ValueError",
+   "message": "Circuit must have at least one non-zero-qubit gate to run on a device",
+   "raised_by": "braket",
+   "at": "braket/circuits/circuit_helpers.py:33"
+  },
+  {
+   "circuit": "Circuit()",
+   "path": "MarqovDevice marqov-sim",
+   "kind": "real",
+   "outcome": "raised",
+   "type": "ValueError",
+   "message": "Circuit must have at least one non-zero-qubit gate to run on a device",
+   "raised_by": "braket",
+   "at": "braket/circuits/circuit_helpers.py:33"
+  },
+  {
+   "circuit": "Circuit()",
+   "path": "MarqovDevice AWS Braket",
+   "kind": "stand-in",
+   "outcome": "handed to provider device",
+   "object": "braket.Circuit"
+  },
+  {
+   "circuit": "Circuit()",
+   "path": "MarqovDevice Azure",
+   "kind": "stand-in",
+   "outcome": "raised",
+   "type": "ValueError",
+   "message": "Azure Quantum target 'ionq.simulator': the circuit has no qubits, so there is nothing to measure and no program to submit.",
+   "raised_by": "marqov",
+   "at": "marqov/executors/_azure_qiskit.py:59"
+  },
+  {
+   "circuit": "Circuit(num_qubits=0)",
+   "path": "LocalExecutor",
+   "kind": "real",
+   "outcome": "returned",
+   "keys": [
+    "0"
+   ],
+   "shots": 10
+  },
+  {
+   "circuit": "Circuit(num_qubits=0)",
+   "path": "LightningExecutor",
+   "kind": "real",
+   "outcome": "raised",
+   "type": "ValueError",
+   "message": "LightningExecutor: the circuit has no gates, so nothing to measure.",
+   "raised_by": "marqov",
+   "at": "marqov/executors/lightning.py:460"
+  },
+  {
+   "circuit": "Circuit(num_qubits=0)",
+   "path": "MarqovDevice local",
+   "kind": "real",
+   "outcome": "raised",
+   "type": "ValueError",
+   "message": "Circuit must have at least one non-zero-qubit gate to run on a device",
+   "raised_by": "braket",
+   "at": "braket/circuits/circuit_helpers.py:33"
+  },
+  {
+   "circuit": "Circuit(num_qubits=0)",
+   "path": "MarqovDevice marqov-sim",
+   "kind": "real",
+   "outcome": "raised",
+   "type": "ValueError",
+   "message": "Circuit must have at least one non-zero-qubit gate to run on a device",
+   "raised_by": "braket",
+   "at": "braket/circuits/circuit_helpers.py:33"
+  },
+  {
+   "circuit": "Circuit(num_qubits=0)",
+   "path": "MarqovDevice AWS Braket",
+   "kind": "stand-in",
+   "outcome": "handed to provider device",
+   "object": "braket.Circuit"
+  },
+  {
+   "circuit": "Circuit(num_qubits=0)",
+   "path": "MarqovDevice Azure",
+   "kind": "stand-in",
+   "outcome": "raised",
+   "type": "ValueError",
+   "message": "Azure Quantum target 'ionq.simulator': the circuit has no qubits, so there is nothing to measure and no program to submit.",
+   "raised_by": "marqov",
+   "at": "marqov/executors/_azure_qiskit.py:59"
+  },
+  {
+   "circuit": "control Circuit().x(0)",
+   "path": "LocalExecutor",
+   "kind": "real",
+   "outcome": "returned",
+   "keys": [
+    "1"
+   ],
+   "shots": 10
+  },
+  {
+   "circuit": "control Circuit().x(0)",
+   "path": "LightningExecutor",
+   "kind": "real",
+   "outcome": "returned",
+   "keys": [
+    "1"
+   ],
+   "shots": 10
+  },
+  {
+   "circuit": "control Circuit().x(0)",
+   "path": "MarqovDevice local",
+   "kind": "real",
+   "outcome": "returned",
+   "keys": [
+    "1"
+   ],
+   "shots": 10
+  },
+  {
+   "circuit": "control Circuit().x(0)",
+   "path": "MarqovDevice marqov-sim",
+   "kind": "real",
+   "outcome": "returned",
+   "keys": [
+    "1"
+   ],
+   "shots": 10
+  },
+  {
+   "circuit": "control Circuit().x(0)",
+   "path": "MarqovDevice AWS Braket",
+   "kind": "stand-in",
+   "outcome": "handed to provider device",
+   "object": "braket.Circuit"
+  },
+  {
+   "circuit": "control Circuit().x(0)",
+   "path": "MarqovDevice Azure",
+   "kind": "stand-in",
+   "outcome": "handed to provider device",
+   "object": "qiskit.QuantumCircuit"
+  }
+ ]
+}
